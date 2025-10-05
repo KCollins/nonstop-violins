@@ -1,5 +1,5 @@
 # nonstop-violins
-Keeping track of our printers.
+Keeping track of our printers. Use mermaid.live to live-edit code.
 
 ```mermaid
 gantt
